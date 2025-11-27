@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zenith Studio - Destek</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0;
+            color: white;
+        }
+        
+        .logo {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .card h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .card p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+        }
+        
+        .contact-info h3 {
+            font-size: 1rem;
+            color: #333;
+        }
+        
+        .contact-info p {
+            color: #666;
+            margin: 0;
+        }
+        
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .faq-item {
+            padding: 20px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-item h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        
+        .faq-item p {
+            color: #666;
+            margin: 0;
+        }
+        
+        .nav-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 2px solid white;
+            border-radius: 25px;
+            transition: all 0.3s;
+        }
+        
+        .nav-links a:hover {
+            background: white;
+            color: #667eea;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: white;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 2rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Zenith Studio</div>
+            <p class="tagline">Spor Stüdyosu Yönetim Uygulaması</p>
+            <nav class="nav-links">
+                <a href="#support">Destek</a>
+                <a href="#faq">SSS</a>
+                <a href="privacy.html">Gizlilik</a>
+                <a href="terms.html">Kullanım Şartları</a>
+            </nav>
+        </header>
+        
+        <section id="support" class="card">
+            <h2>📞 İletişim & Destek</h2>
+            <p>Zenith Studio ile ilgili sorularınız için bize ulaşabilirsiniz.</p>
+            
+            <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <div class="contact-info">
+                    <h3>E-posta</h3>
+                    <p><a href="mailto:support@zenithstudio.app">support@zenithstudio.app</a></p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <span class="contact-icon">⏰</span>
+                <div class="contact-info">
+                    <h3>Yanıt Süresi</h3>
+                    <p>Genellikle 24 saat içinde yanıt veriyoruz</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <span class="contact-icon">🌍</span>
+                <div class="contact-info">
+                    <h3>Konum</h3>
+                    <p>İstanbul, Türkiye</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="faq" class="card">
+            <h2>❓ Sıkça Sorulan Sorular</h2>
+            
+            <div class="faq-item">
+                <h3>Zenith Studio nedir?</h3>
+                <p>Zenith Studio, pilates, yoga ve fitness stüdyoları için geliştirilmiş kapsamlı bir yönetim uygulamasıdır. Üye takibi, ders planlaması, paket yönetimi ve finansal raporlama özelliklerini tek bir uygulamada sunar.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Uygulama ücretsiz mi?</h3>
+                <p>Zenith Studio'yu ücretsiz olarak indirebilir ve temel özellikleri kullanabilirsiniz. Premium özellikler için abonelik seçeneklerimiz mevcuttur.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Verilerim güvende mi?</h3>
+                <p>Evet, tüm verileriniz güvenli bulut altyapısında şifrelenmiş olarak saklanır. Gizlilik politikamızı inceleyebilirsiniz.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Birden fazla stüdyo yönetebilir miyim?</h3>
+                <p>Evet, Zenith Studio ile birden fazla lokasyonu tek hesaptan yönetebilirsiniz.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Teknik bir sorun yaşıyorum, ne yapmalıyım?</h3>
+                <p>support@zenithstudio.app adresine e-posta göndererek destek ekibimize ulaşabilirsiniz. Sorununuzu detaylı açıklarsanız daha hızlı yardımcı olabiliriz.</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>© 2025 Zenith Studio. Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+</body>
+</html>
